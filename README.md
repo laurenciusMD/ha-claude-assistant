@@ -1,3 +1,5 @@
+> **Neu:** Dieses Repo enthält jetzt auch die [Ruder-App](RUDER-APP.md) für Home Assistant.
+
 # Claude Assistant - Home Assistant Addon
 
 **Claude Code CLI Integration für Home Assistant - Keine API-Kosten!**

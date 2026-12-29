@@ -1,0 +1,14 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "confirm": {"description": "Rudergerät {name} einrichten?"},
+      "user": {"description": "Rudergerät auswählen", "data": {"address": "Gerät"}}
+    },
+    "abort": {
+      "already_configured": "Das Rudergerät ist schon eingerichtet.",
+      "already_in_progress": "Die Einrichtung läuft bereits.",
+      "no_devices_found": "Kein Rudergerät gefunden. Monitor einschalten und erneut versuchen."
+    }
+  }
+}

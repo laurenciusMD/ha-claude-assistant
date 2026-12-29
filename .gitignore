@@ -8,3 +8,6 @@ __pycache__/
 .vscode/
 .idea/
 Dockerfile.standalone
+
+__pycache__/
+.pytest_cache/
