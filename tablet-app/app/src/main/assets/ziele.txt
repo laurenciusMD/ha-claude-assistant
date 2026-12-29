@@ -1,0 +1,33 @@
+# Stelle;x;y;Art;Hoehe;Name - Daten: OpenStreetMap-Mitwirkende, ODbL 1.0
+257;0;0;seilbruecke;70;Elbauenbrücke
+1220;7431;-11743;doppelturm;45;St. Jakobi
+1558;7043;-11621;turm;27;
+1689;0;0;balken;0;Thälmannbrücke
+3666;5486;-10098;kirche;32;St. Laurentii in Frohse
+7949;3006;-6581;kirche;30;
+8030;3153;-6442;faehre;0;Gierfähre Westerhüsen
+8969;2544;-5626;kirche;35;
+9230;2371;-5375;kirche;32;St. Gertraud in Salbke
+13943;656;-1821;faehre;0;Fähre Buckau
+15038;0;0;bogen;0;Sternbrücke
+15134;278;-799;dampfer;0;
+15152;421;-773;aussicht;60;Albinmüller-Turm
+15406;0;0;hubbruecke;0;Hubbrücke
+15758;152;-192;felsen;0;Domfelsen
+15868;15;-6;dom;104;Magdeburger Dom
+16077;-16;250;zitadelle;30;
+16160;164;268;doppelturm;50;
+16558;0;0;balken;0;Neue Strombrücke
+16602;464;673;doppelturm;60;St. Johannis
+17051;751;960;kirche;40;
+17098;909;903;muehle;0;Schiffmühle
+17165;823;1054;kirche;30;
+17706;0;0;balken;0;Jerusalembrücken
+17747;0;0;balken;0;
+18340;2182;1571;kegel;60;Jahrtausendturm
+19357;0;0;fachwerk;0;Herrenkrug-Eisenbahnbrücke
+19589;2053;3170;mast;160;
+20080;0;0;steg;0;Herrenkrugsteg
+28547;0;0;balken;0;Autobahnbrücke A 2
+29102;4794;11314;kirche;25;
+29646;0;0;trog;0;Kanalbrücke Magdeburg

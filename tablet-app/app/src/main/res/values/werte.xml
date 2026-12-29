@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rudern</string>
+    <color name="schwarz">#000000</color>
+    <style name="Anzeige" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/schwarz</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27" xmlns:tools="http://schemas.android.com/tools">shortEdges</item>
+    </style>
+</resources>
